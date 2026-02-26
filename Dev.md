@@ -13,11 +13,11 @@ If you want to stop using an ID whether that be from updating your mod or deprec
 // ID must be registered before used
 StreamproofAPI.add(String id, String label, ComponentCategory category, boolean defaultStreamproof)
 
-// For rendering that uses DrawContext/GuiGraphics
+// For rendering that uses DrawContext/GuiGraphics/RenderCommandQueue
 StreamproofAPI.begin(String id)
 StreamproofAPI.end(String id)
 
-// For rendering that immediately draws to the framebuffer or VertexConsumerProvider
+// For rendering that immediately draws to the framebuffer or VertexConsumerProvider (needs to be split if batched for this to work)
 StreamproofAPI.beginImmediate(String id)
 StreamproofAPI.endImmediate(String id)
 

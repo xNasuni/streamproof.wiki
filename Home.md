@@ -1,4 +1,6 @@
-# Welcome to the Streamproof wiki!
+# Welcome to the Streamproof User wiki!
+
+For developers and API users visit the [Developer wiki](https://github.com/xNasuni/Streamproof/wiki/dev)
 
 You can toggle the Streamproof menu by using the `Right Shift` key. You can change the key you have to press in Minecraft settings.  
 

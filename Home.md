@@ -11,10 +11,17 @@ You can toggle the Streamproof menu by using the `Right Shift` key. You can chan
 All of the configuration is edited via this menu. Here's a list of them:
 
 ```diff
+main
 + Hide F3 Overlay from OBS
++ Hide Maps (Buggy, holding maps or when on an item frame, works with map art as well) from OBS
 + Hide Debug Hitboxes from OBS
 + Hide Chat Messages from OBS
 + Hide Chat Input from OBS
++ Hide Scoreboard from OBS
++ Hide Player List from OBS
++ Hide Subtitles from OBS
+
+extras
 + Hide InventoryHudPlus's armor overlay from OBS
 + Hide InventoryHudPlus's potion overlay from OBS
 + Hide InventoryHudPlus's inventory overlay from OBS
@@ -28,3 +35,4 @@ The options that are about external mods require you to have them installed in o
 ### References
 [InventoryHudPlus](https://modrinth.com/mod/inventoryhudplus)
 [XaerosMinimap](https://modrinth.com/mod/xaeros-minimap)
+[Flashback](https://modrinth.com/mod/flashback)

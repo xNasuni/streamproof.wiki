@@ -4,6 +4,15 @@ For Mod users visit the [User wiki](https://github.com/xNasuni/Streamproof/wiki)
 
 You can embed the Streamproof API by adding this to gradle.
 ```gradle
+repositories {
+    maven { url = "https://api.modrinth.com/maven" }
+}
+
+dependencies {
+    // include is required to embed the api that uses reflection at runtime into your mod
+    // modImplementation is not used because this api is just java code, nonfabric
+    include(implementation("maven.modrinth:streamproof:0.2.0:api"))
+}
 ```
 
 You must add your Unique IDs to the system before you use the API. You can not remove them at runtime.

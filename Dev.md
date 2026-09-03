@@ -11,7 +11,7 @@ repositories {
 dependencies {
     // include is required to embed the api that uses reflection at runtime into your mod
     // modImplementation is not used because this api is just java code, nonfabric
-    include(implementation("maven.modrinth:streamproof:0.2.0:api"))
+    include(implementation("maven.modrinth:streamproof:0.3.0:api"))
 }
 ```
 
@@ -26,7 +26,7 @@ StreamproofAPI.add(String id, String label, ComponentCategory category, boolean 
 StreamproofAPI.begin(String id)
 StreamproofAPI.end(String id)
 
-// For rendering that immediately draws to the framebuffer or VertexConsumerProvider (needs to be split if batched for this to work)
+// For rendering that immediately draws to the framebuffer or VertexConsumerProvider (can't be batched, needs to be split if batched)
 StreamproofAPI.beginImmediate(String id)
 StreamproofAPI.endImmediate(String id)
 

@@ -15,27 +15,27 @@ All of the configuration is edited via this menu. Here's a list of them:
 
 ```diff
 main
-+ Hide F3 Overlay from OBS
-+ Hide Maps (holding maps or when on an item frame, works with map art as well) from OBS
-+ Hide Debug Hitboxes from OBS
-+ Hide Chat Messages from OBS
-+ Hide Chat Input from OBS
-+ Hide Scoreboard from OBS
-+ Hide Player List from OBS
-+ Hide Subtitles from OBS
++ Hide F3 Overlay
++ Hide Maps (holding maps or when on an item frame, works with map art as well)
++ Hide Debug Hitboxes
++ Hide Chat Messages
++ Hide Chat Input
++ Hide Scoreboard
++ Hide Player List
++ Hide Subtitles
 
 extras
-+ Hide Apple Skin's Overlay from OBS
-+ Hide Uku's Armor HUD from OBS
-+ Hide InventoryHudPlus's armor overlay from OBS
-+ Hide InventoryHudPlus's potion overlay from OBS
-+ Hide InventoryHudPlus's inventory overlay from OBS
-+ Hide XaerosMinimap's minimap hud from OBS
-+ Hide XaerosMinimap's waypoints from OBS
-+ Hide Streamproof ImGui menu from OBS
++ Hide Apple Skin's Overlay
++ Hide Uku's Armor HUD
++ Hide InventoryHudPlus's armor overlay
++ Hide InventoryHudPlus's potion overlay
++ Hide InventoryHudPlus's inventory overlay
++ Hide XaerosMinimap's minimap hud
++ Hide XaerosMinimap's waypoints
++ Hide Streamproof ImGui menu
 ```
 
-The options that are about external mods require you to have them installed in order to start hiding them, obviously.
+The options that are about external mods require you to have them installed in order to start hiding them, because obviously without the mod there is nothing to see or hide in the first place.
 
 ### References
 [AppleSkin](https://modrinth.com/mod/appleskin)
